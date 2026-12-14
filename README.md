@@ -1,4 +1,5 @@
 # 联想 小新 Pro 16IHU 2021 - OpenCore EFI
+**中文简体** | [English](README_EN.md)
 
 面向联想小新Pro 16IHU 2021（型号 82L9，**intel i5-11300H**）的 OpenCore 引导配置。这是一套针对具体机型的配置：Iris Xe 核显使用 WhateverXe 而非 WhateverGreen，Synaptics I2C 触控板使用完整 VoodooI2C 驱动栈，Intel cAVS/SST 数字麦克风使用 TGLDmic，Realtek ALC257 声卡使用 AppleALC。
 
@@ -190,7 +191,7 @@ Kernel quirks 开启：AppleCpuPmCfgLock、AppleXcpmCfgLock、AppleXcpmExtraMsrs
 
 
 它会输出一个序列号和与之匹配的 MLB。请成对使用：序列号与 MLB 必须来自同一次生成，否则 iMessage/FaceTime 激活会失败。
-![三码生成](image/OCAT.png)
+![三码生成](Images/OCAT-Screenshot.png)
 
 
 
