@@ -1,4 +1,5 @@
 # Lenovo XiaoXin Pro 16IHU 2021 - OpenCore EFI
+[中文简体](README.md) | **English**
 
 An OpenCore bootloader configuration for the Lenovo XiaoXin Pro 16IHU 2021 (model 82L9，**intel i5-11300H**), an Intel 11th-Generation Tiger Lake laptop. It is a machine-specific build: Iris Xe graphics is driven by WhateverXe instead of WhateverGreen, the Synaptics I2C touchpad uses the full VoodooI2C stack, the Intel cAVS/SST digital microphone uses TGLDmic, and the Realtek ALC257 codec uses AppleALC.
 
@@ -190,7 +191,7 @@ The published EFI has had its three identifiers removed. Specifically, these fie
 - Generate with [OCAT](https://github.com/ic005k/OCAuxiliaryTools)
 
 It prints a serial number and a matching MLB on the same line. Keep them together: the serial and MLB must come from the same generated pair, otherwise iMessage/FaceTime activation will fail.
-![eg.Screenshot](image/)
+![eg.Screenshot](Images/OCAT-Screenshot)
 
 
 ## 9. Cautions
