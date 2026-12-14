@@ -191,7 +191,7 @@ The published EFI has had its three identifiers removed. Specifically, these fie
 - Generate with [OCAT](https://github.com/ic005k/OCAuxiliaryTools)
 
 It prints a serial number and a matching MLB on the same line. Keep them together: the serial and MLB must come from the same generated pair, otherwise iMessage/FaceTime activation will fail.
-![eg.Screenshot](Images/OCAT-Screenshot)
+![eg.Screenshot](Images/OCAT-Screenshot.png)
 
 
 ## 9. Cautions
