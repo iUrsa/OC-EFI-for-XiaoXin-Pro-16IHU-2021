@@ -190,7 +190,7 @@ Kernel quirks 开启：AppleCpuPmCfgLock、AppleXcpmCfgLock、AppleXcpmExtraMsrs
 
 `PlatformInfo > Automatic` 为 `true`，`UpdateSMBIOS` 为 `true` 且 `UpdateSMBIOSMode = Create`，因此即使字段为空，OpenCore 首次启动时也会生成一套临时值。但在真机上仍建议手动生成一套规范的值，以保证与机型匹配并被 Apple 服务接受。
 
-### 方法一：用 [OCAT](https://github.com/ic005k/OCAuxiliaryTools) 生成（推荐）
+- **用 [OCAT](https://github.com/ic005k/OCAuxiliaryTools) 生成（推荐）**
 
 
 它会输出一个序列号和与之匹配的 MLB。请成对使用：序列号与 MLB 必须来自同一次生成，否则 iMessage/FaceTime 激活会失败。
